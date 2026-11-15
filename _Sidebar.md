@@ -9,6 +9,7 @@
 * [Comfydl Builtin](Docs-comfydl-builtin)
 * [Crashsite](Docs-crashsite)
 * [Dehydrate Manifest](Docs-dehydrate_manifest)
+* [Observation Pack](Docs-observation-pack)
 * [Profiling Logging](Docs-profiling-logging)
 * [Profiling M1 Memory Estimation](Docs-profiling-m1-memory-estimation)
 * [Profiling M2 Compute And Watchdog](Docs-profiling-m2-compute-and-watchdog)
